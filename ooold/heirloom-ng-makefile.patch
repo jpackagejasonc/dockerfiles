@@ -1,0 +1,11 @@
+--- makefile.orig	2026-03-15 16:57:33
++++ makefile	2026-03-15 16:57:41
+@@ -10,7 +10,7 @@
+ 	getconf getopt grep groups hd head hostname id join \
+ 	kill line listusers ln logins logname ls \
+ 	mail man $(TTYBC) mkdir mkfifo mknod more mvdir \
+-	nawk news nice nl nohup oawk od \
++	news nice nl nohup od \
+ 	paste pathchk pg pgrep pr printenv printf priocntl ps psrinfo pwd \
+ 	random readlink renice rev rm rmdir \
+ 	sdiff sed seq setpgrp shl sleep sort spell split stty su sum sync \

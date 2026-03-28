@@ -1,0 +1,37 @@
+--- Makefile.mk.orig	2026-03-15 16:54:28
++++ Makefile.mk	2026-03-15 16:54:57
+@@ -39,7 +39,7 @@
+ 		rm -f $(ROOT)$(SU3BIN)/$$i; \
+ 		sh build/crossln $(ROOT)$(SUSBIN)/$$i $(ROOT)$(SU3BIN)/$$i $(ROOT); \
+ 	done
+-	for i in csplit date egrep fgrep find getconf grep id mkdir nawk pg; \
++	for i in csplit date egrep fgrep find getconf grep id mkdir pg; \
+ 	do \
+ 		rm -f $(ROOT)$(S42BIN)/$$i; \
+ 		sh build/crossln $(ROOT)$(SUSBIN)/$$i $(ROOT)$(S42BIN)/$$i $(ROOT); \
+@@ -73,25 +73,4 @@
+ 	sh build/crossln $(ROOT)$(SV3BIN)/more $(ROOT)$(UCBBIN)/more $(ROOT)
+ 	rm -f $(ROOT)$(UCBBIN)/catman
+ 	sh build/crossln $(ROOT)$(DEFSBIN)/catman $(ROOT)$(UCBBIN)/catman $(ROOT)
+-	for i in sccs prt; \
+-	do \
+-		rm -f $(ROOT)$(UCBBIN)/$$i; \
+-		sh build/crossln $(ROOT)$(CCSBIN)/$$i $(ROOT)$(UCBBIN)/$$i $(ROOT); \
+-	done
+-	rm -f $(ROOT)$(SV3BIN)/awk
+-	sh build/crossln $(ROOT)$(DEFBIN)/oawk $(ROOT)$(SV3BIN)/awk $(ROOT)
+-	rm -f $(ROOT)$(S42BIN)/awk
+-	sh build/crossln $(ROOT)$(S42BIN)/nawk $(ROOT)$(S42BIN)/awk $(ROOT)
+-	rm -f $(ROOT)$(SUSBIN)/awk
+-	sh build/crossln $(ROOT)$(SUSBIN)/nawk $(ROOT)$(SUSBIN)/awk $(ROOT)
+-	rm -f $(ROOT)$(SU3BIN)/awk
+-	sh build/crossln $(ROOT)$(SU3BIN)/nawk $(ROOT)$(SU3BIN)/awk $(ROOT)
+-	rm -f $(ROOT)$(MANDIR)/man1/awk.1
+-	if test $(DEFBIN) = $(S42BIN) -o $(DEFBIN) = $(SUSBIN) \
+-		-o $(DEFBIN) = $(SU3BIN) ; \
+-	then \
+-		sh build/crossln $(ROOT)$(MANDIR)/man1/nawk.1 $(ROOT)$(MANDIR)/man1/awk.1 $(ROOT); \
+-	else \
+-		sh build/crossln $(ROOT)$(MANDIR)/man1/oawk.1 $(ROOT)$(MANDIR)/man1/awk.1 $(ROOT); \
+-	fi
+ 	$(SHELL) build/maninst -c -m 644 intro.1 $(ROOT)$(MANDIR)/man1/intro.1

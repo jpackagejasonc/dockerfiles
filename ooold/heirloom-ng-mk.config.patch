@@ -1,0 +1,11 @@
+--- build/mk.config.orig	2026-03-27 23:25:20
++++ build/mk.config	2026-03-28 00:03:30
+@@ -134,7 +134,7 @@
+ # does not supply our needs. Use -ltermcap instead and add -DUSE_TERMCAP
+ # to CPPFLAGS.
+ #
+-LCURS = -lcurses -ltinfo
++LCURS = -lncursesw
+ 
+ #
+ # Socket library, necessary on Solaris and Open UNIX. If your system has
