@@ -1,0 +1,12 @@
+--- date/date.c.orig	2026-03-15 16:44:46
++++ date/date.c	2026-03-15 16:45:20
+@@ -17,6 +17,9 @@
+ static const char sccsid[] USED = "@(#)date.sl	1.27 (gritter) 12/16/07";
+ #endif
+ 
++#include	<sys/time.h>
++#include	<sys/types.h>
++
+ #include	<unistd.h>
+ #include	<stdio.h>
+ #include	<string.h>
